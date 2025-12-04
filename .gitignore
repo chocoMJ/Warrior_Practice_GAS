@@ -1,0 +1,37 @@
+# Visual Studio
+.vs/
+.vscode/
+*.sln
+*.vcxproj*
+*.opensdf
+*.sdf
+*.suo
+
+# Build artifacts
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+Script/
+
+# Unreal project specific files
+*.log
+*.tlog
+*.pdb
+*.obj
+
+# Plugins
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Mac/OSX
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Backup
+*.bak
+*.tmp
+*.temp
